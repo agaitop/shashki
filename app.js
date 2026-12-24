@@ -83,7 +83,7 @@ function renderBoard() {
         const div = document.createElement("div");
         div.className = "piece" + (p.king ? " king" : "");
         const img = document.createElement("img");
-        img.src = p.color === "w" ? "assets/piece-white.png" : "assets/piece-black.png";
+        img.src = p.color === "w" ? "piece-white.png" : "piece-black.png";
         img.draggable = false;
         div.appendChild(img);
         cell.appendChild(div);
